@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "silkyboot",
+  "version": "${version}",
+  "name": "SilkyBoot",
+  "description": "Smooths Minecraft 1.21.11 startup by capping background worker threads and lowering their OS scheduling priority during boot.",
+  "authors": [
+    "SilkyBoot"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "com.silkyboot.SilkyBootPreLaunch"
+    ],
+    "client": [
+      "com.silkyboot.SilkyBootClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
